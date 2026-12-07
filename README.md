@@ -2,15 +2,6 @@
 
 REST API dengan Node.js, Express.js (TypeScript), dan MySQL.
 
-## Cara Menjalankan
-
-1. Buat database: import `database.sql` lewat phpMyAdmin / MySQL
-2. Salin `.env.example` menjadi `.env`, lalu sesuaikan isinya
-3. Isi `CLOUDINARY_CLOUD_NAME`, `CLOUDINARY_API_KEY`, `CLOUDINARY_API_SECRET` di `.env` (dari dashboard cloudinary.com)
-4. `npm install`
-5. `npm run seed` (membuat akun uji + data contoh)
-6. `npm run dev`
-
 ## Akun Pengujian
 
 | Role  | Email          | Password |
