@@ -4,6 +4,7 @@ import jwt from "jsonwebtoken";
 import { RowDataPacket, ResultSetHeader } from "mysql2";
 import { db } from "../config/db";
 import { AuthRequest } from "../types";
+// TODO: Implementasi Login & Register
 
 export const register = async (req: Request, res: Response) => {
   const { name, email, password } = req.body ?? {};
